@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Assignment6b</title>
+<style>
+	@font-face {
+		font-family: Raleway;
+		src: url("raleway.ttf");
+		font-family: HV Regular;
+		src: url("hvregular.ttf");
+	} #page {
+        width: 100%;
+		background: white;
+		margin: 0 auto;
+	} main {
+		display: grid;
+        width: 80%;
+		max-width: 1152px;
+        height: auto;
+        margin: 36px auto 40px auto;
+		margin-bottom: 40px;
+        border: 1px dashed gray;
+        grid-gap: 4px;
+		grid-template-rows: repeat(3, 200px);
+		grid-template-columns: repeat (3, 1fr);
+	} main img {
+        width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+    } main img:nth-child(1) {
+        grid-area: 1/1/4/2;
+    } main img:nth-child(2) {
+        grid-area: 1/2/2/3;
+    } main img:nth-child(3) {
+        grid-area: 2/2/3/3;
+    } main img:nth-child(4) {
+        grid-area: 3/2/4/3;
+	 } main img:nth-child(5) {
+        grid-area: 1/3/4/4;
+    } main p {
+        font: 14pt/1.4em Raleway, sans-serif;
+        margin-bottom: 12px;
+	} #banner {
+        width: 100%;
+		height: 300px;
+	} ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 25pt/2.0em Raleway, sans-serif;
+        list-style: none;
+        float: left;
+        width: 100%;
+        height: 65px;
+        text-align: center;
+        background: #9BA175;
+	} .horizontal-list {
+			display: flex;
+			gap: 3px;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: #FCF8F0;
+	}.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px; 
+  padding: 15px;
+    }.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+	} h2 {
+		font: italic 100pt/.1em HV Regular, serif;
+		text-align: left;
+		margin: 0x;
+	} .title {
+		clear: both;
+		padding-top: 10px;
+		patting-bottom: 15px;
+	} .horizontal-list li a {
+		text-decoration: none;
+		color: inherit;
+		display: block;
+	}
+	</style>
+	</head>
+
+<body>
+ <div id="page">
+<div>
+	<img id="banner" src="portfoliobanner.jpg" alt="Portfolio Title Banner"/>
+</div>
+<div>
+        <ul class="horizontal-list">
+		    <li><a href="homepage.html">HOME</a></li>
+            <li><a href="aboutpage.html">ABOUT</a></li>
+			<li><a href="gridportfolio.html">PORTFOLIO</a></li>
+			<li><a href="tables.html">RESOURCES</a></li>
+			<li><a href="contact.html">CONTACT</a></li>
+        </ul>
+	</div>
+<div class="title">
+<h2>PHOTOGRAPHY</h2>
+</div>
+<div>
+<main>
+	<img src="photo-four.jpg" alt="Ferns of Rotorua New Zealand">
+	<img src="photo-two.jpg" alt="Romantic Wedding Photograph at The Venetian Las Vegas">
+	<img src="photo-three.jpg" alt="Corvin Castle in Hunedoara, Romania at Christmas Time">
+	<img src="photo-one.jpg" alt="Gray Cat in a Pot at El Pinto in Albuquerque, New Mexico">
+	<img src="photo-five.jpg" alt="Boot Store in Prescott, Arizona">
+</main>
+</div>
+<div class="title">
+<h2>SCREENPRINTS</h2>
+</div>
+	
+<div class="gallery">
+  <img src="sharkflower.jpg" alt="Fragile Peace">
+  <img src="balance.jpg" alt="Balance">
+  <img src="rage.jpg" alt="Feminine Rage">
+  <img src="fierce.jpg" alt="Fierce Connection">
+  <img src="harmony.jpg" alt="Harmony">
+  <img src="bats.jpg" alt="Baby Bat">
+</div>
+<div class="title">
+<h2>GRAPHIC DESIGN</h2>
+</div>
+	
+<div class="gallery">
+  <img src="hanhd.jpg" alt="Have a Nice Hair Day - Black Friday">
+  <img src="apparel.jpg" alt="Apparel Company Mockup">
+  <img src="advocate.jpg" alt="Advocacy Flyer">
+</div>
+</div>
+</body>
+</html>

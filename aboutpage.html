@@ -1,0 +1,209 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Javascript</title>
+<style>
+	@font-face {
+		font-family: Raleway;
+		src: url("raleway.ttf");
+		font-family: HV Regular;
+		src: url("hvregular.ttf");
+	} #page {
+        width: 100%;
+		background: white;
+		margin: 0 auto;
+	} #banner {
+        width: 100%;
+		height: 300px;
+	} ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 25pt/2.0em Raleway, sans-serif;
+        list-style: none;
+        float: left;
+        width: 100%;
+        height: 65px;
+        text-align: center;
+        background: #9BA175;
+	} .horizontal-list {
+			display: flex;
+			gap: 3px;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: #FCF8F0
+	} .contact-text {
+		margin-bottom: 10px;
+		text-align: right;
+	} .contact-text h2,
+	  .contact-text p {
+	 text-align: right;
+	} h2 {
+		font: italic 100pt/.1em HV Regular, serif;
+		text-align: left;
+		margin: 0x;
+	} p {
+		font: italic 24pt/2.3em Raleway, sans-serif;
+		text-align: left;
+		margin: -80px 0 0 0;
+	} .floating-img {
+		border-radius: 100px;
+		margin: 40px 24px 24px 60px;
+		height: 600px;
+		animation: float 3s ease-in-out infinite;
+	} .artistphoto {
+		display: flex;
+		align-items: flex-end;
+	} .artist-text {
+		margin-bottom: 10px;
+		text-align: left;
+	} .fact-box {
+  width: 80vw;
+  max-width: 700px;
+  margin: 4vh auto;
+  padding: 4vh 3vw;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+} #fact-display {
+  font-family: "Raleway", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: #102a43;
+  min-height: 3.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2.5vh;
+}
+.fact-box button {
+  font-family: "Raleway", sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  padding: 12px 28px;
+  background-color: #9BA175;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.fact-box button:hover {
+  background-color: #BB958F;
+  transform: translateY(-2px); 
+}
+.fact-box button:active {
+  transform: translateY(0);
+}
+	.menu-row {
+		display: flex;
+		justify-content: center;
+		gap: 50px;
+		padding: 20px;
+	}
+	.menu-card {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		width: 240px;
+		height: 240px;
+		padding: 24px;
+		background-color: #BB958F;
+		border-radius: 32px;
+		font: italic 24pt/.5em Raleway, sans-serif;
+		color: #FCF8F0;
+		transition: transform 0.25s ease, background-color 0.25s ease;
+	}
+	.menu-card:hover {
+		transform: translateY(-6px);
+		background-color: #e8e1d3;
+	}
+	.circle-img {
+		width: 120px;
+		height: 150px; 
+		border-radius: 50%;
+		object-fit: cover;
+		align-self: center;
+		margin-top: 16px;
+	}
+	.card-label {
+		align-self: flex-start;
+		font-size: 16px;
+		font-weight: 600;
+		letter-spacing: 0.05em;
+	} .horizontal-list li a {
+		text-decoration: none;
+		color: inherit;
+		display: block;
+	}
+	</style>
+</head>
+
+<body>
+<div id="page">
+<div>
+	<img id="banner" src="aboutpagebanner.jpg" alt="Homepage Title Banner"/>
+</div>
+	
+<div>
+        <ul class="horizontal-list">
+		    <li><a href="homepage.html">HOME</a></li>
+            <li><a href="aboutpage.html">ABOUT</a></li>
+			<li><a href="gridportfolio.html">PORTFOLIO</a></li>
+			<li><a href="tables.html">RESOURCES</a></li>
+			<li><a href="contact.html">CONTACT</a></li>
+        </ul>
+</div>
+	
+	<div class="artistphoto">
+		<img class="floating-img" src="artistphotofilm.jpg" alt="Gabby Towns - Las Vegas Photographer and Printmaker"/>
+		<div class="artist-text">
+		<h2>GABBY TOWNS</h2>
+		<p>LAS VEGAS PHOTOGRAPHER AND PRINTMAKER</p>
+		</div>
+		 </div>
+	<div class="fact-box">
+  <p id="fact-display">Click the button to learn a random fact about me!</p>
+  <button onclick="newFact()">Tell me something random</button>
+	</div>
+<script>
+const facts = [
+  "I started my photography career in England when I was 15!",
+  "I love to use depictions of animals and plants in my work.",
+  "My new favorite medium is Screenprinting.",
+  "Crocheting was one of the first hobbies I learned."
+];
+
+function newFact() {
+  const randomIndex = Math.floor(Math.random() * facts.length);
+  document.getElementById("fact-display").textContent = facts[randomIndex];
+}
+</script>
+	<div class="menu-row">
+	<a href="gridportfolio.html" class="menu-card">
+	 <img src="portfolio.jpg" alt="Portfolio Preview" class="circle-img">
+	 <span class="card-label">PORTFOLIO &rarr;</span>
+	</a>
+	<a href="tables.html" class="menu-card">
+	 <img src="resources.jpg" alt="Resources Preview" class="circle-img">
+	 <span class="card-label">RESOURCES &rarr;</span>
+	</a>
+	<a href="page3.html" class="menu-card">
+	 <img src="contact.jpg" alt="Contact Preview" class="circle-img">
+	 <span class="card-label">CONTACT &rarr;</span>
+	</a>
+	
+	</div>
+	</div>
+	
+</body>
+</html>

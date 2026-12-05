@@ -1,0 +1,230 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Animation</title>
+<style>
+	@font-face {
+		font-family: Raleway;
+		src: url("raleway.ttf");
+		font-family: HV Regular;
+		src: url("hvregular.ttf");
+	} #page {
+        width: 100%;
+		background: white;
+		margin: 0 auto;
+	} #banner {
+        width: 100%;
+		height: 300px;
+	} ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 25pt/2.0em Raleway, sans-serif;
+        list-style: none;
+        float: left;
+        width: 100%;
+        height: 65px;
+        text-align: center;
+        background: #9BA175;
+	} .horizontal-list {
+			display: flex;
+			gap: 3px;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: #FCF8F0
+	} .contact-text {
+		margin-bottom: 10px;
+		text-align: right;
+	} .contact-text h2,
+	  .contact-text p {
+	 text-align: right;
+	} h2 {
+		font: italic 75pt/.5em HV Regular, serif;
+		text-align: left;
+		margin: 0x;
+	} p {
+		font: italic 24pt/2.3em Raleway, sans-serif;
+		text-align: left;
+		margin: -80px 0 0 0;
+	} .floating-img {
+		border-radius: 100px;
+		margin: 40px 24px 24px 60px;
+		height: 600px;
+	} .artistphoto {
+		display: flex;
+		align-items: flex-end;
+	} .artist-text {
+		margin-bottom: 10px;
+		text-align: left;
+	}
+	.carousel {
+		margin: 100px auto;
+		width: 100%;
+		border: 1px solid black;
+		display: flex;
+		overflow-x: auto;
+	}
+	.carousel::-webkit-scrollbar {
+		display: none;
+	} 
+	.group {
+		display: flex;
+		align-items: center;
+		justify-content: center; 
+		gap: 1em;
+		animation: spin 22s infinite linear;
+		padding-right: 1em;
+	}
+	.card {
+		flex: 0 0 8em;
+		height: 10em;
+		background: gray;
+		font: italic 24pt/2.3em Raleway, sans-serif;
+		border-radius: .2em;
+		text-align: center;
+		align-content: center;
+		overflow: hidden;
+	}
+	.card img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+	}
+			@keyframes spin {
+				from {translate: 0%;}
+				to {translate: -100%}
+	}
+	.page-link {
+		color: black;
+		font: italic 75pt/2.2em HV Regular, serif;
+		text-align: left;
+		margin: 0x;
+	}
+	.page-link: hover {
+		color: #9BA175;
+	}
+	.menu-row {
+		display: flex;
+		justify-content: center;
+		gap: 50px;
+		padding: 20px;
+	}
+	.menu-card {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		width: 240px;
+		height: 240px;
+		padding: 24px;
+		background-color: #BB958F;
+		border-radius: 32px;
+		font: italic 24pt/.5em Raleway, sans-serif;
+		color: #FCF8F0;
+		transition: transform 0.25s ease, background-color 0.25s ease;
+	}
+	.menu-card:hover {
+		transform: translateY(-6px);
+		background-color: #e8e1d3;
+	}
+	.circle-img {
+		width: 120px;
+		height: 150px; 
+		border-radius: 50%;
+		object-fit: cover;
+		align-self: center;
+		margin-top: 16px;
+	}
+	.card-label {
+		align-self: flex-start;
+		font-size: 16px;
+		font-weight: 600;
+		letter-spacing: 0.05em;
+	} .horizontal-list li a {
+		text-decoration: none;
+		color: inherit;
+		display: block;
+	}
+	</style>
+</head>
+
+<body>
+<div id="page">
+<div>
+	<img id="banner" src="homepagebanner.jpg" alt="Homepage Title Banner"/>
+</div>
+	
+<div>
+        <ul class="horizontal-list">
+		    <li><a href="homepage.html">HOME</a></li>
+            <li><a href="aboutpage.html">ABOUT</a></li>
+			<li><a href="gridportfolio.html">PORTFOLIO</a></li>
+			<li><a href="tables.html">RESOURCES</a></li>
+			<li><a href="contact.html">CONTACT</a></li>
+        </ul>
+</div>
+
+	<div class="carousel">
+		<div class="group">
+	  <div class="card"><img src="1.jpg" alt="image1"></div>
+	  <div class="card"><img src="2.jpg" alt="image1"></div>
+	  <div class="card"><img src="3.jpg" alt="image1"></div>
+	  <div class="card"><img src="4.jpg" alt="image1"></div>
+	  <div class="card"><img src="5.jpg" alt="image1"></div>
+	  <div class="card"><img src="6.jpg" alt="image1"></div>
+	  <div class="card"><img src="7.jpg" alt="image1"></div>
+	  <div class="card"><img src="8.jpg" alt="image1"></div>
+	  <div class="card"><img src="9.jpg" alt="image1"></div>
+	  <div class="card"><img src="10.jpg" alt="image1"></div>
+	  <div class="card"><img src="11.jpg" alt="image1"></div>
+	  <div class="card"><img src="12.jpg" alt="image1"></div>
+	</div>
+	<div aria-hidden class="group">
+	  <div class="card"><img src="13.jpg" alt="image1"></div>
+	  <div class="card"><img src="14.jpg" alt="image1"></div>
+	  <div class="card"><img src="15.jpg" alt="image1"></div>
+	  <div class="card"><img src="16.jpg" alt="image1"></div>
+	  <div class="card"><img src="17.jpg" alt="image1"></div>
+	  <div class="card"><img src="18.jpg" alt="image1"></div>
+	  <div class="card"><img src="19.jpg" alt="image1"></div>
+	  <div class="card"><img src="20.jpg" alt="image1"></div>
+	  <div class="card"><img src="21.jpg" alt="image1"></div>
+	  <div class="card"><img src="22.jpg" alt="image1"></div>
+	  <div class="card"><img src="23.jpg" alt="image1"></div>
+	  <div class="card"><img src="24.jpg" alt="image1"></div>
+	</div>
+	</div>
+	<div class="artistphoto">
+		<img class="floating-img" src="artistphoto.jpg" alt="Gabby Towns - Las Vegas Photographer and Printmaker"/>
+		<div class="artist-text">
+		<a href="aboutpage.html" class="page-link">MEET GABBY TOWNS &gt;</a>
+		<p>LAS VEGAS PHOTOGRAPHER AND PRINTMAKER</p>
+		</div>
+	</div>
+	
+<div class="menu-row">
+	<a href="gridportfolio.html" class="menu-card">
+	 <img src="portfolio.jpg" alt="Portfolio Preview" class="circle-img">
+	 <span class="card-label">PORTFOLIO &rarr;</span>
+	</a>
+	<a href="tables.html" class="menu-card">
+	 <img src="resources.jpg" alt="Resources Preview" class="circle-img">
+	 <span class="card-label">RESOURCES &rarr;</span>
+	</a>
+	<a href="page3.html" class="menu-card">
+	 <img src="contact.jpg" alt="Contact Preview" class="circle-img">
+	 <span class="card-label">CONTACT &rarr;</span>
+	</a>
+	
+	</div>
+	 
+	</div>
+</body>
+</html>
