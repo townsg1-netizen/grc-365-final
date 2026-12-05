@@ -1,0 +1,157 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+<style>
+
+    @font-face {
+		font-family: Georgia;
+        src: url("../GRC 365/GRC 365 Assignment 7 Forms/georgia.ttf");
+		font-family: Marne;
+		src: url("../GRC 365/GRC 365 Assignment 7 Forms/marne.ttf");
+		font-family: Raleway;
+		src: url("../GRC 365/GRC 365 Assignment 7 Forms/raleway.ttf")
+    } h1 {
+        text-align: center;
+        font-weight: normal;
+		font: 36pt/1.2em Marne;
+	 } h2 {
+        text-align: left;
+        font-weight: normal;
+		font: 16pt/1.2em Georgia;
+	 } h3 {
+        text-align: left;
+        font-weight: normal;
+		font: 12pt/0.1em Georgia;
+    } form {
+        width: 600px;
+        min-height: 1065px;
+        padding: 24px;
+        background: lightblue;
+        margin: 36px auto;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+        border-radius: 18px;
+        font: 14pt/1.2em Georgia;
+    } fieldset {
+        margin-top: 18px;
+    } #personal input, #submit {
+        width: 100%;
+        height: 24px;
+        margin-bottom: 12px;
+	} textarea {
+		width: 98%;
+		height: 140px;
+	} input[type="submit"] {
+		width: 140px;
+		height: 40px;
+		background: lightgray;
+		display: block;
+		margin: 0 auto;
+		font: 16pt/1.2em Marne;
+	} #banner {
+        width: 100%;
+		height: 300px;
+	} ul {
+        width: 100%;
+        margin-top: -4px;
+    } li {
+        font: 25pt/2.0em Raleway, sans-serif;
+        list-style: none;
+        float: left;
+        width: 100%;
+        height: 65px;
+        text-align: center;
+        background: #9BA175;
+	}.horizontal-list {
+			display: flex;
+			gap: 3px;
+			list-style: none;
+			padding: 0;
+			margin: 0;
+    } a li {
+        color: black;
+    } a {
+        text-decoration: none;
+    } li:hover, a li:hover {
+        background: #FCF8F0;
+	} .horizontal-list li a {
+		text-decoration: none;
+		color: inherit;
+		display: block;
+</style>
+</head>
+
+<body>
+	<div>
+        <ul class="horizontal-list">
+		    <li><a href="../GRC 365/GRC 365 Assignment 7 Forms/homepage.html">HOME</a></li>
+            <li><a href="../GRC 365/GRC 365 Assignment 7 Forms/aboutpage.html">ABOUT</a></li>
+			<li><a href="../GRC 365/GRC 365 Assignment 7 Forms/gridportfolio.html">PORTFOLIO</a></li>
+			<li><a href="../GRC 365/GRC 365 Assignment 7 Forms/tables.html">RESOURCES</a></li>
+			<li><a href="../GRC 365/GRC 365 Assignment 7 Forms/contact.html">CONTACT</a></li>
+        </ul>
+</div>
+    <form action="#" method="post">
+    <h1>ART SURVEY</h1>
+	<fieldset>
+	<label>First Name </label> <br/>
+	<input type="text" /><br/>
+	<br/>
+	<label>Last Name </label> <br/>
+	<input type="text" /><br/> <br>
+	<label>Email </label> <br/>
+	<input type="text" /><br/>
+	</fieldset>
+	<br/>
+	<fieldset>
+	<h2>How did you find us?</h2>
+	<input type="radio" name="discovery" /><label>Instagram</label><br>
+	<input type="radio" name="discovery" /><label>Facebook</label><br>
+	<input type="radio" name="discovery" /><label>TikTok</label><br>
+	<input type="radio" name="discovery" /><label>Browser Search</label><br>
+	<input type="radio" name="discovery" /><label>Friend/Family</label><br>
+	<input type="radio" name="discovery" /><label>Other</label><br>
+	</fieldset>
+	<br/>
+	<fieldset>
+	<h2>How do you like to feel when viewing artwork?</h2>
+	<h3>PLEASE SELECT ALL THAT APPLY</h3>
+	<input type="checkbox"><label> Joy/Happiness</label>
+	<input type="checkbox"><label> Peace</label>
+	<input type="checkbox"><label> Fear/Uneasiness</label>
+	<input type="checkbox"><label> Confusion</label> 
+	<br/>
+	<input type="checkbox"><label> Interested</label>
+	<input type="checkbox"><label> Nostalgia</label>
+	<input type="checkbox"><label> Angry</label>
+	<input type="checkbox"><label> Passionate</label>
+	</fieldset>
+	<br/>
+	<fieldset>
+	<h2>How do you like to feel when making artwork?</h2>
+	<h3>PLEASE SELECT ALL THAT APPLY</h3>
+	<input type="checkbox"><label> Joy/Happiness</label>
+	<input type="checkbox"><label> Peace</label>
+	<input type="checkbox"><label> Fear/Uneasiness</label>
+	<input type="checkbox"><label> Confusion</label> 
+	<br/>
+	<input type="checkbox"><label> Interested</label>
+	<input type="checkbox"><label> Nostalgia</label>
+	<input type="checkbox"><label> Angry</label>
+	<input type="checkbox"><label> Passionate</label>
+	</fieldset>
+	<br/>
+	<fieldset>
+	<h2>We would love to hear a little bit about your favorite art piece that you have seen or made!</h2>
+	<textarea>
+	</textarea> 
+	<br/>
+	</fieldset>
+	<br/>
+	<br/>
+	<input type="submit" value="SUBMIT" />
+    </form>
+</body>
+</html>
